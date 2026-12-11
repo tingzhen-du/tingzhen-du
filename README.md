@@ -1,4 +1,4 @@
 <p align="left">
-  <img src="./wanted-neon-header.gif" width="626" alt="VI neon sweep and Wanted heading"><br>
-  <img src="./wanted-stars-once.gif" width="626" alt="Wanted level rises from one to six white stars">
+  <img src="./wanted-ascii-header.gif" width="626" alt="Color ASCII VI neon sweep and Wanted heading"><br>
+  <img src="./wanted-ascii-stars.svg" width="626" alt="Six white ASCII wanted stars light up from right to left and keep flashing">
 </p>
