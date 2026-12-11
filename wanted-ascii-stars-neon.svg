@@ -80,7 +80,7 @@
 <use href="#star" x="543" y="8"/>
     </g>
     <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
-      <feGaussianBlur stdDeviation="5"/>
+      <feGaussianBlur stdDeviation="7"/>
     </filter>
   </defs>
   <rect width="626" height="88" fill="#110e1a"/>
